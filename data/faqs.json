@@ -1,0 +1,368 @@
+{
+  "version": 1,
+  "updated": "2026-12-04",
+  "note": "Draft answers for the trip assistant. An ST advisor must review every answer before launch. Never add prices, visa rules or health rules as facts: link to the official source instead.",
+  "categories": [
+    { "id": "planning", "name": "Planning and destinations", "icon": "map" },
+    { "id": "flights", "name": "Flights", "icon": "plane" },
+    { "id": "booking", "name": "Quotes and booking", "icon": "file" },
+    { "id": "payments", "name": "Payments and prices", "icon": "card" },
+    { "id": "changes", "name": "Changes, cancellations and disruptions", "icon": "refresh" },
+    { "id": "documents", "name": "Passports, visas and entry", "icon": "passport" },
+    { "id": "baggage", "name": "Baggage and travel day", "icon": "luggage" },
+    { "id": "insurance", "name": "Insurance, health and safety", "icon": "shield" },
+    { "id": "about", "name": "About us, privacy and AI", "icon": "info" }
+  ],
+  "faqs": [
+    {
+      "id": "planning-01", "category": "planning",
+      "question": "Can you help me plan a whole trip, not just flights?",
+      "answer": "Yes. An ST advisor can put together flights, accommodation, transfers, tours and insurance into one itinerary. Start with the AI planner for ideas, then ask for a quote and an advisor will build the full trip with you.",
+      "keywords": ["plan", "whole", "itinerary", "package", "holiday", "accommodation", "hotel", "tour"],
+      "links": [{ "label": "Plan with AI", "href": "/plan" }, { "label": "Get a quote", "href": "/enquiry" }]
+    },
+    {
+      "id": "planning-02", "category": "planning",
+      "question": "Where is good for a family holiday with young kids?",
+      "answer": "Popular family picks from New Zealand are the Gold Coast, Fiji, Rarotonga and Sydney: short flights, kids' clubs and plenty to do. Tell the planner your kids' ages and budget for ideas, and your advisor will suggest family-friendly places to stay.",
+      "keywords": ["family", "kids", "children", "toddler", "baby", "child", "friendly", "where"],
+      "links": [{ "label": "Explore the Pacific", "href": "/search?type=places&q=Pacific%20Islands" }, { "label": "Plan with AI", "href": "/plan" }]
+    },
+    {
+      "id": "planning-03", "category": "planning",
+      "question": "When is the best time to visit a destination?",
+      "answer": "It depends on where you're going. Search for a place on our site to see its best time to visit, and your advisor can suggest dates that avoid peak prices and school holidays if you're flexible.",
+      "keywords": ["best", "time", "when", "season", "weather", "month", "visit"],
+      "links": [{ "label": "Search places", "href": "/search?type=places" }]
+    },
+    {
+      "id": "planning-04", "category": "planning",
+      "question": "Can you help me plan a trip to visit family overseas?",
+      "answer": "Yes, visiting friends and relatives is one of the main trips we plan. Tell us who's travelling, how long you'd like to stay and any events like weddings or festivals, and we'll look for fares with good baggage allowances and flexible dates.",
+      "keywords": ["visit", "family", "relatives", "whanau", "wedding", "festival", "home", "vfr", "parents"],
+      "links": [{ "label": "Get a quote", "href": "/enquiry" }]
+    },
+    {
+      "id": "planning-05", "category": "planning",
+      "question": "Can you organise a group trip?",
+      "answer": "Yes. Group trips like family reunions, weddings, sports teams and school groups are best handled by an advisor, who can hold seats and rooms together and manage names and payments for everyone.",
+      "keywords": ["group", "reunion", "team", "school", "party", "many", "people", "together"],
+      "links": [{ "label": "Ask an advisor", "href": "/enquiry" }]
+    },
+    {
+      "id": "planning-06", "category": "planning",
+      "question": "Do you book cruises, tours and hotels too?",
+      "answer": "Yes. Your advisor can include cruises, guided tours, hotels, car hire and activities in your quote, alongside your flights.",
+      "keywords": ["cruise", "tour", "hotel", "car", "hire", "rental", "activity", "accommodation", "resort"],
+      "links": [{ "label": "Get a quote", "href": "/enquiry" }]
+    },
+    {
+      "id": "planning-07", "category": "planning",
+      "question": "Can you plan a honeymoon or special occasion trip?",
+      "answer": "Absolutely. Let your advisor know it's a honeymoon, anniversary or birthday and they'll look for special touches with suppliers where available.",
+      "keywords": ["honeymoon", "anniversary", "birthday", "romantic", "special", "occasion", "celebration"],
+      "links": [{ "label": "Get a quote", "href": "/enquiry" }]
+    },
+    {
+      "id": "flights-01", "category": "flights",
+      "question": "How do I search for flights?",
+      "answer": "Use the Flights tab in the search box on our home page: choose where you're flying from and to, your dates and who's travelling. You'll see sample options, then an advisor checks live prices and availability for you.",
+      "keywords": ["search", "find", "flight", "flights", "fly", "how"],
+      "links": [{ "label": "Search flights", "href": "/search?type=flights" }]
+    },
+    {
+      "id": "flights-02", "category": "flights",
+      "question": "Are the fares on your website live prices?",
+      "answer": "Not yet. The fares shown in search are samples to give you an idea. When you request an option, an ST advisor checks live availability and sends a real quote in NZD with the airline's terms.",
+      "keywords": ["live", "real", "price", "fare", "accurate", "sample", "current"],
+      "links": [{ "label": "Get a quote", "href": "/enquiry" }]
+    },
+    {
+      "id": "flights-03", "category": "flights",
+      "question": "Can I choose my seats?",
+      "answer": "Usually, yes. Seat selection depends on the airline and fare type: some include it, others charge. Your advisor can request seats together for families when booking.",
+      "keywords": ["seat", "seats", "choose", "select", "together", "window", "aisle"],
+      "links": []
+    },
+    {
+      "id": "flights-04", "category": "flights",
+      "question": "Can you book flights with a stopover?",
+      "answer": "Yes. A stopover in places like Singapore, Hong Kong or Dubai can break up a long journey to India, Asia or Europe. Ask your advisor to add one to your quote.",
+      "keywords": ["stopover", "layover", "transit", "connection", "break", "stop"],
+      "links": [{ "label": "Ask an advisor", "href": "/enquiry" }]
+    },
+    {
+      "id": "flights-05", "category": "flights",
+      "question": "Can I book a one-way flight?",
+      "answer": "Yes. Choose 'One way' in the flight search. Note that some countries ask for proof of onward travel, so check the entry rules on SafeTravel before you go.",
+      "keywords": ["one", "way", "oneway", "single", "onward"],
+      "links": [{ "label": "Search flights", "href": "/search?type=flights" }, { "label": "SafeTravel", "href": "https://www.safetravel.govt.nz", "external": true }]
+    },
+    {
+      "id": "flights-06", "category": "flights",
+      "question": "Do you book business class or premium economy?",
+      "answer": "Yes. Let your advisor know which cabin you'd like and they'll compare options, including upgrades using points where the airline allows it.",
+      "keywords": ["business", "premium", "economy", "first", "class", "cabin", "upgrade"],
+      "links": [{ "label": "Get a quote", "href": "/enquiry" }]
+    },
+    {
+      "id": "flights-07", "category": "flights",
+      "question": "Can I use my Airpoints or frequent flyer points?",
+      "answer": "Your advisor can add your frequent flyer number so you earn points. Booking reward seats with points is usually done directly with the airline, but we're happy to advise.",
+      "keywords": ["airpoints", "points", "frequent", "flyer", "miles", "loyalty", "reward"],
+      "links": []
+    },
+    {
+      "id": "booking-01", "category": "booking",
+      "question": "How do I get a quote?",
+      "answer": "Fill in the 'Get a quote' form with your destination, dates and travellers, or hand over a plan from the AI planner. An ST advisor replies within one working day with options in NZD.",
+      "keywords": ["quote", "how", "get", "request", "price", "estimate"],
+      "links": [{ "label": "Get a quote", "href": "/enquiry" }]
+    },
+    {
+      "id": "booking-02", "category": "booking",
+      "question": "How long does it take to get a quote?",
+      "answer": "Usually within one working day. Complex trips like multi-stop or group travel can take a little longer, and your advisor will let you know.",
+      "keywords": ["long", "quick", "fast", "wait", "reply", "respond", "time", "quote"],
+      "links": []
+    },
+    {
+      "id": "booking-03", "category": "booking",
+      "question": "How long is a quote valid for?",
+      "answer": "Each quote shows the date its prices are held until. Airfares change often, so after that date your advisor will need to recheck them.",
+      "keywords": ["valid", "hold", "held", "expire", "expiry", "quote", "until"],
+      "links": []
+    },
+    {
+      "id": "booking-04", "category": "booking",
+      "question": "How do I confirm my booking?",
+      "answer": "Choose an option on your quote, read and accept the supplier's terms, then pay the deposit. Your advisor confirms the booking and sends your documents.",
+      "keywords": ["confirm", "book", "booking", "accept", "secure", "reserve"],
+      "links": [{ "label": "My trips", "href": "/trips" }]
+    },
+    {
+      "id": "booking-05", "category": "booking",
+      "question": "Where can I see my booking and documents?",
+      "answer": "Everything is in 'My trips': your quote, flights in local time, travellers, reminders and documents like e-tickets and vouchers once they're ready.",
+      "keywords": ["see", "view", "my", "trip", "booking", "documents", "eticket", "ticket", "itinerary", "voucher"],
+      "links": [{ "label": "My trips", "href": "/trips" }]
+    },
+    {
+      "id": "booking-06", "category": "booking",
+      "question": "Why do names need to match the passport exactly?",
+      "answer": "Airlines check that the name on your ticket matches your passport. A mismatch can mean being refused boarding or paying name-change fees, so enter names exactly as printed, including middle names and hyphens.",
+      "keywords": ["name", "names", "match", "spelling", "passport", "middle", "hyphen", "wrong"],
+      "links": []
+    },
+    {
+      "id": "payments-01", "category": "payments",
+      "question": "How much deposit do I need to pay?",
+      "answer": "The deposit is shown on your quote. It's usually a percentage of the total, and some airline fares need paying in full straight away. Your advisor will explain what applies.",
+      "keywords": ["deposit", "how", "much", "pay", "upfront"],
+      "links": []
+    },
+    {
+      "id": "payments-02", "category": "payments",
+      "question": "When is the balance due?",
+      "answer": "The balance due date is on your quote and in 'My trips', and we send you a reminder before it's due.",
+      "keywords": ["balance", "due", "final", "payment", "remaining", "rest", "when"],
+      "links": [{ "label": "My trips", "href": "/trips" }]
+    },
+    {
+      "id": "payments-03", "category": "payments",
+      "question": "How can I pay?",
+      "answer": "You pay securely on our payment provider's page. Accepted payment methods will be listed there. ST Travels NZ never sees or stores your full card number.",
+      "keywords": ["pay", "payment", "method", "card", "credit", "debit", "visa", "mastercard", "bank", "transfer"],
+      "links": []
+    },
+    {
+      "id": "payments-04", "category": "payments",
+      "question": "Are prices in New Zealand dollars?",
+      "answer": "Yes, all quotes are in NZD. If a supplier charges in another currency, your advisor will tell you before you book.",
+      "keywords": ["nzd", "currency", "dollars", "new", "zealand", "exchange", "foreign"],
+      "links": []
+    },
+    {
+      "id": "payments-05", "category": "payments",
+      "question": "Do you charge a booking fee?",
+      "answer": "Any ST Travels NZ service fees are shown clearly on your quote before you pay, so there are no surprises. Our fee schedule will be published in our booking terms.",
+      "keywords": ["fee", "fees", "charge", "service", "booking", "commission", "extra", "hidden"],
+      "links": [{ "label": "Booking terms", "href": "/legal#terms" }]
+    },
+    {
+      "id": "payments-06", "category": "payments",
+      "question": "My payment failed. What should I do?",
+      "answer": "If a payment is declined you haven't been charged and your booking stays unpaid. Try another card or contact your bank. If it keeps failing, message your advisor and they'll help.",
+      "keywords": ["payment", "failed", "declined", "error", "card", "rejected", "charged", "twice", "double"],
+      "links": [{ "label": "Contact an advisor", "href": "/enquiry" }]
+    },
+    {
+      "id": "changes-01", "category": "changes",
+      "question": "Can I change my booking after paying?",
+      "answer": "Often, yes. What you can change, and any fees, depend on your fare's terms, which are shown on your quote. Message your advisor and they'll check the options for you.",
+      "keywords": ["change", "amend", "modify", "date", "booking", "after", "different"],
+      "links": [{ "label": "My trips", "href": "/trips" }]
+    },
+    {
+      "id": "changes-02", "category": "changes",
+      "question": "Can I cancel and get a refund?",
+      "answer": "It depends on the supplier's terms shown on your quote. Some fares are refundable less a fee, others give a credit, and some aren't refundable. Your advisor will tell you exactly what you'd get back before you cancel.",
+      "keywords": ["cancel", "cancellation", "refund", "money", "back", "credit"],
+      "links": [{ "label": "Cancellation policy", "href": "/legal#cancellation" }]
+    },
+    {
+      "id": "changes-03", "category": "changes",
+      "question": "What happens if my flight is cancelled or delayed?",
+      "answer": "We watch your flights. If one changes, your advisor is alerted straight away and prepares rebooking options for you, so you don't need to call the airline. You'll get a message with your options.",
+      "keywords": ["flight", "cancelled", "canceled", "delayed", "delay", "disruption", "disrupted", "rebook", "missed"],
+      "links": [{ "label": "My trips", "href": "/trips" }]
+    },
+    {
+      "id": "changes-04", "category": "changes",
+      "question": "Who do I contact if something goes wrong while I'm travelling?",
+      "answer": "Message your advisor from 'My trips' or call us during office hours. For emergencies overseas, contact local emergency services and the nearest New Zealand embassy, and check SafeTravel for help.",
+      "keywords": ["wrong", "emergency", "help", "contact", "overseas", "travelling", "problem", "stuck", "lost"],
+      "links": [{ "label": "SafeTravel", "href": "https://www.safetravel.govt.nz", "external": true }]
+    },
+    {
+      "id": "changes-05", "category": "changes",
+      "question": "Can I change the name on a ticket?",
+      "answer": "Most airlines don't allow a ticket to be transferred to another person, but small spelling corrections are sometimes possible. Contact your advisor as soon as you notice a mistake.",
+      "keywords": ["name", "change", "ticket", "transfer", "spelling", "correction", "mistake"],
+      "links": []
+    },
+    {
+      "id": "changes-06", "category": "changes",
+      "question": "What if I miss my flight?",
+      "answer": "Contact the airline at the airport straight away and message your advisor. If you miss a flight, airlines often cancel the rest of your booking, so it's important to act quickly.",
+      "keywords": ["miss", "missed", "late", "flight", "no", "show"],
+      "links": []
+    },
+    {
+      "id": "changes-07", "category": "changes",
+      "question": "How do I make a complaint?",
+      "answer": "We're sorry if something wasn't right. Our complaints process explains how to raise a concern and our response times.",
+      "keywords": ["complaint", "complain", "unhappy", "feedback", "problem", "bad", "service"],
+      "links": [{ "label": "Complaints process", "href": "/legal#complaints" }]
+    },
+    {
+      "id": "documents-01", "category": "documents",
+      "question": "Do I need a visa?",
+      "answer": "Visa and entry rules depend on your passport and destination, and they change, so we don't confirm them in chat. Check SafeTravel and the destination's official government website. Your advisor will confirm what applies before you book.",
+      "keywords": ["visa", "visas", "need", "entry", "requirement", "require", "permit", "eta", "esta"],
+      "links": [{ "label": "SafeTravel", "href": "https://www.safetravel.govt.nz", "external": true }]
+    },
+    {
+      "id": "documents-02", "category": "documents",
+      "question": "How long does my passport need to be valid?",
+      "answer": "Many countries need your passport to be valid for at least 6 months after you return, but rules differ. We'll warn you if a traveller's passport looks short, and your advisor confirms the rule for your destination.",
+      "keywords": ["passport", "valid", "validity", "expire", "expiry", "months", "six", "6"],
+      "links": [{ "label": "Passports (DIA)", "href": "https://www.passports.govt.nz", "external": true }]
+    },
+    {
+      "id": "documents-03", "category": "documents",
+      "question": "How do I renew my New Zealand passport?",
+      "answer": "Renew online through the Department of Internal Affairs. Allow plenty of time before you travel, especially before school holidays.",
+      "keywords": ["renew", "renewal", "new", "passport", "apply", "application", "dia"],
+      "links": [{ "label": "Passports (DIA)", "href": "https://www.passports.govt.nz", "external": true }]
+    },
+    {
+      "id": "documents-04", "category": "documents",
+      "question": "Do children need their own passport?",
+      "answer": "Yes, every child needs their own passport, including babies. Some countries ask for extra documents if a child travels with only one parent, so check the official entry rules.",
+      "keywords": ["child", "children", "kids", "baby", "infant", "own", "passport", "parent"],
+      "links": [{ "label": "SafeTravel", "href": "https://www.safetravel.govt.nz", "external": true }]
+    },
+    {
+      "id": "documents-05", "category": "documents",
+      "question": "Do I need a transit visa for a stopover?",
+      "answer": "Some countries need a transit visa even if you don't leave the airport. It depends on your passport and route, so check the official rules for each country you pass through. Your advisor will flag it on your quote.",
+      "keywords": ["transit", "visa", "stopover", "layover", "connection", "through"],
+      "links": [{ "label": "SafeTravel", "href": "https://www.safetravel.govt.nz", "external": true }]
+    },
+    {
+      "id": "documents-06", "category": "documents",
+      "question": "What documents should I take on my trip?",
+      "answer": "Your passport, any visas, your e-tickets and itinerary, travel insurance details and accommodation vouchers. Everything we issue is in 'My trips', and it's worth keeping copies on your phone.",
+      "keywords": ["documents", "take", "bring", "need", "pack", "papers", "checklist"],
+      "links": [{ "label": "My trips", "href": "/trips" }]
+    },
+    {
+      "id": "baggage-01", "category": "baggage",
+      "question": "How much baggage can I take?",
+      "answer": "Baggage allowance depends on the airline and fare type. Your advisor lists it for each option on your quote, and can find fares with extra bags for long trips.",
+      "keywords": ["baggage", "luggage", "bag", "bags", "allowance", "suitcase", "kg", "weight", "how", "much"],
+      "links": []
+    },
+    {
+      "id": "baggage-02", "category": "baggage",
+      "question": "Can I add extra baggage?",
+      "answer": "Usually, yes. Extra bags are often cheaper when added before you fly than at the airport. Ask your advisor to add them.",
+      "keywords": ["extra", "baggage", "luggage", "bag", "add", "additional", "more"],
+      "links": []
+    },
+    {
+      "id": "baggage-03", "category": "baggage",
+      "question": "When does online check-in open?",
+      "answer": "It depends on the airline, often 24 to 48 hours before departure. We send you a reminder when check-in opens for your flight.",
+      "keywords": ["check", "checkin", "online", "open", "opens", "when"],
+      "links": [{ "label": "My trips", "href": "/trips" }]
+    },
+    {
+      "id": "baggage-04", "category": "baggage",
+      "question": "How early should I get to the airport?",
+      "answer": "As a guide, allow at least 3 hours for international flights and 1 hour for domestic, and more in busy holiday periods. Check your airline's advice for your flight.",
+      "keywords": ["early", "airport", "arrive", "get", "time", "before", "hours"],
+      "links": []
+    },
+    {
+      "id": "baggage-05", "category": "baggage",
+      "question": "What if my bag is lost or damaged?",
+      "answer": "Report it at the airline's baggage desk before you leave the airport and keep the reference number. Then let your advisor and your travel insurer know.",
+      "keywords": ["lost", "damaged", "missing", "baggage", "luggage", "bag", "delayed", "broken"],
+      "links": []
+    },
+    {
+      "id": "insurance-01", "category": "insurance",
+      "question": "Do I need travel insurance?",
+      "answer": "We strongly recommend it. Good travel insurance can cover cancellations, medical costs and lost bags. Your advisor can include a policy in your quote.",
+      "keywords": ["insurance", "insure", "cover", "covered", "policy", "need"],
+      "links": [{ "label": "Get a quote", "href": "/enquiry" }]
+    },
+    {
+      "id": "insurance-02", "category": "insurance",
+      "question": "Do I need vaccinations for my trip?",
+      "answer": "Health requirements depend on where you're going and your own health, so we don't advise on them in chat. Talk to your doctor or a travel clinic well before you go, and check SafeTravel.",
+      "keywords": ["vaccination", "vaccine", "vaccinations", "health", "doctor", "medical", "injection", "jab"],
+      "links": [{ "label": "SafeTravel", "href": "https://www.safetravel.govt.nz", "external": true }]
+    },
+    {
+      "id": "insurance-03", "category": "insurance",
+      "question": "Is it safe to travel to a country right now?",
+      "answer": "Check the New Zealand Government's SafeTravel advice for your destination, and register your trip there. Your advisor will mention any advisories that affect your booking.",
+      "keywords": ["safe", "safety", "danger", "advisory", "warning", "risk", "security", "travel", "now"],
+      "links": [{ "label": "SafeTravel", "href": "https://www.safetravel.govt.nz", "external": true }]
+    },
+    {
+      "id": "about-01", "category": "about",
+      "question": "How do I contact an advisor?",
+      "answer": "Send an enquiry and an ST advisor will reply within one working day. If you've already booked, message your advisor from 'My trips'.",
+      "keywords": ["contact", "advisor", "agent", "human", "person", "talk", "call", "phone", "email", "speak"],
+      "links": [{ "label": "Contact an advisor", "href": "/enquiry" }]
+    },
+    {
+      "id": "about-02", "category": "about",
+      "question": "How do you use AI?",
+      "answer": "AI helps draft ideas, itineraries and messages faster. A real ST advisor checks and approves everything before it reaches you, and the AI never confirms prices, visa or health rules without an official source.",
+      "keywords": ["ai", "artificial", "intelligence", "bot", "chatbot", "robot", "automated", "real"],
+      "links": [{ "label": "How we use AI", "href": "/legal#ai" }]
+    },
+    {
+      "id": "about-03", "category": "about",
+      "question": "How do you protect my personal information?",
+      "answer": "We follow the New Zealand Privacy Act 2020. Passport details are encrypted, masked on screen and never sent to the AI, and card details are handled only by our payment provider. You can ask for a copy of your information at any time.",
+      "keywords": ["privacy", "private", "data", "information", "personal", "secure", "security", "protect", "passport"],
+      "links": [{ "label": "Privacy policy", "href": "/legal#privacy" }]
+    }
+  ]
+}
