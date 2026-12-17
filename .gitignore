@@ -26,3 +26,34 @@ next-env.d.ts
 /Documents/08-Demo/.last-run.log
 
 tsconfig.tsbuildinfo
+
+# Local-only project documents
+/01-Coding-Standards.md
+/01-Deployment-Plan.md
+/01-Operations-Runbook.md
+/01-Project-Charter.md
+/01-Software-Requirements-Specification.md
+/01-System-Architecture.md
+/01-Test-Strategy-and-Plan.md
+/02-Detailed-Design.md
+/02-Development-Guide.md
+/02-Feasibility-Study.md
+/02-Maintenance-and-Support-Plan.md
+/02-Rollback-and-Recovery-Plan.md
+/02-Test-Summary-Report.md
+/02-User-Stories.md
+/03-Configuration-Guide.md
+/03-Database-Design.md
+/03-Defect-Log.md
+/03-Incident-and-Breach-Response.md
+/03-Project-Plan.md
+/03-Requirements-Traceability-Matrix.md
+/04-API-Specification.md
+/04-Performance-Test-Report.md
+/04-Release-Notes.md
+/04-Risk-Register.md
+/05-Accessibility-Report.md
+/05-UI-UX-Design.md
+/06-Security-Design.md
+/06-UAT-Plan.md
+/07-Smoke-Test-Execution-Report.md
