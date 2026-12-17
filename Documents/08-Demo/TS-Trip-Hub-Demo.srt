@@ -1,0 +1,119 @@
+1
+00:00:00,077 --> 00:00:12,931
+Hi! Welcome to TS Trip Hub, a travel planning app for New Zealand. The idea is simple: you plan your trip with AI, and a real travel advisor books it for you. Let me show you around.
+
+2
+00:00:14,872 --> 00:00:24,153
+This is the home page. It's built for holidays at home and visiting family, so places across New Zealand, and domestic flights, are right up front.
+
+3
+00:00:26,249 --> 00:00:33,651
+Scroll down, and you'll find places to go. Every photo credits its photographer, just as its licence asks.
+
+4
+00:00:36,211 --> 00:00:41,110
+And here are popular domestic routes. One click shows you sample flights.
+
+5
+00:00:42,482 --> 00:00:46,495
+Now, let's search for somewhere. I'll type Queenstown.
+
+6
+00:00:46,849 --> 00:00:50,703
+Suggestions pop up as you type, straight from OpenStreetMap.
+
+7
+00:00:51,057 --> 00:00:58,125
+Next, I'll pick my travel dates. Not sure yet? Just tick the box, and you'll get ideas instead.
+
+8
+00:00:58,491 --> 00:01:07,065
+Here's the place page. You get a quick summary from Wikipedia, the nearest airport, and a quote request with Queenstown already filled in.
+
+9
+00:01:09,082 --> 00:01:14,338
+Further down, there are things to see nearby. They load in while you're already reading.
+
+10
+00:01:15,855 --> 00:01:28,362
+Let's look at flights, Auckland to Queenstown. Notice these are clearly marked as sample fares. We never show a made-up price as if it were real. An advisor always confirms the actual fare.
+
+11
+00:01:32,693 --> 00:01:37,417
+If one looks good, request it, and the quote form opens already filled in.
+
+12
+00:01:38,641 --> 00:01:46,564
+Planning something further away? The overseas page has popular destinations from New Zealand, with notes our advisors have checked.
+
+13
+00:01:51,960 --> 00:01:59,662
+Now for my favourite part: the AI trip planner. These starter questions come from a question bank that our advisors look after.
+
+14
+00:02:02,146 --> 00:02:11,737
+Here's the answer for a Queenstown long weekend. It comes straight from that bank. An advisor has reviewed it, and you'll notice it never promises a price.
+
+15
+00:02:18,478 --> 00:02:29,730
+Let's try something trickier: a visa question. The planner won't guess at visa rules. Instead, it points you to the official government advice, which is exactly what you'd want.
+
+16
+00:02:31,285 --> 00:02:34,046
+There's also a trip assistant on every page.
+
+17
+00:02:39,753 --> 00:02:46,171
+It answers common questions in seconds. And when it doesn't know, it puts you in touch with a real person.
+
+18
+00:02:47,504 --> 00:02:53,444
+Ready to book? Asking for a quote takes about a minute, and the form checks itself as you go.
+
+19
+00:03:06,504 --> 00:03:11,220
+Traveller names have to match the passport, so we check that before anything's booked.
+
+20
+00:03:11,581 --> 00:03:18,634
+And that's it, sent! You get a reference number straight away, and the request goes directly to our advisors.
+
+21
+00:03:20,175 --> 00:03:22,501
+Now, let's sign in as a client.
+
+22
+00:03:28,466 --> 00:03:32,724
+All your trips live here, each with its status, and what happens next.
+
+23
+00:03:34,955 --> 00:03:45,248
+Let's open one. Oh no, the airline has cancelled a flight! The good news is, you see it straight away, and your advisor is already sorting out a new one.
+
+24
+00:03:47,999 --> 00:03:54,710
+Everything else is here too: your itinerary, reminders, documents, and messages with your advisor.
+
+25
+00:03:55,837 --> 00:04:00,001
+Finally, let's switch sides, and see what the advisor sees.
+
+26
+00:04:04,253 --> 00:04:08,553
+The advisor's workbench shows what needs doing today, all at a glance.
+
+27
+00:04:09,724 --> 00:04:15,155
+And look, there's the quote request we sent a moment ago, ready to be turned into a quote.
+
+28
+00:04:16,269 --> 00:04:25,100
+This is the heart of TS Trip Hub. The AI drafts the messages, but nothing reaches a client until an advisor has checked it, and approved it.
+
+29
+00:04:26,352 --> 00:04:31,142
+Advisors also write and review the planner's answers, right here in the question bank.
+
+30
+00:04:31,584 --> 00:04:37,676
+So that's TS Trip Hub. AI drafts, a person approves. Thanks for watching!

@@ -1,0 +1,253 @@
+@import "tailwindcss";
+
+/* Design tokens: white, red, peach and rose gold. */
+@theme {
+  --color-ink: #2b1a1c;
+  --color-ink-soft: #5b4245;
+  --color-muted: #7a6265;
+  --color-line: #f0e1dc;
+  /* Form field borders: 3.3:1 on white, the minimum WCAG 2.1 (1.4.11) asks for a control's edge. */
+  --color-field: #9a8b85;
+  --color-canvas: #fffaf8;
+
+  --color-brand-50: #fdf6f4;
+  --color-brand-100: #f9e8e3;
+  --color-brand-500: #c27566;
+  --color-brand-600: #a85d50;
+  --color-brand-700: #8c4a40;
+  --color-brand-900: #5c332e;
+
+  --color-ocean-600: #8c4a40;
+  --color-ocean-900: #5c332e;
+
+  --color-sun-50: #fff8f3;
+  --color-sun-500: #f98b51;
+  --color-sun-700: #9a4527;
+
+  --color-coral-50: #fff1f2;
+  --color-coral-600: #c8102e;
+
+  /* White, red, peach and rose gold palette */
+  --color-rosegold-50: #fdf6f4;
+  --color-rosegold-100: #f9e8e3;
+  --color-rosegold-200: #f2d0c7;
+  --color-rosegold-300: #e6b0a3;
+  --color-rosegold-400: #d68f80;
+  --color-rosegold-500: #c27566;
+  --color-rosegold-600: #a85d50;
+  --color-rosegold-700: #8c4a40;
+  --color-rosegold-800: #713c35;
+  --color-rosegold-900: #5c332e;
+  --color-rosegold-950: #321916;
+
+  --color-peach-50: #fff8f3;
+  --color-peach-100: #ffeee2;
+  --color-peach-200: #ffdcc5;
+  --color-peach-300: #ffc5a1;
+  --color-peach-400: #ffa874;
+  --color-peach-500: #f98b51;
+  --color-peach-600: #e86f36;
+  --color-peach-700: #c1552a;
+  --color-peach-800: #9a4527;
+  --color-peach-900: #7c3a24;
+  --color-peach-950: #431b0f;
+
+  --color-crimson-50: #fff1f2;
+  --color-crimson-100: #ffe0e3;
+  --color-crimson-200: #ffc6cc;
+  --color-crimson-300: #ff9ba6;
+  --color-crimson-400: #f86476;
+  --color-crimson-500: #ec3550;
+  --color-crimson-600: #d4173a;
+  --color-crimson-700: #b20f30;
+  --color-crimson-800: #94102e;
+  --color-crimson-900: #7e112d;
+  --color-crimson-950: #460414;
+
+  /* Older colour names used across the components now map onto that palette:
+     sky, indigo, blue, violet, purple, emerald → rose gold; teal, fuchsia → red; cyan, amber, yellow, orange → peach. */
+  --color-sky-50: #fdf6f4;
+  --color-sky-100: #f9e8e3;
+  --color-sky-200: #f2d0c7;
+  --color-sky-300: #e6b0a3;
+  --color-sky-400: #d68f80;
+  --color-sky-500: #c27566;
+  --color-sky-600: #a85d50;
+  --color-sky-700: #8c4a40;
+  --color-sky-800: #713c35;
+  --color-sky-900: #5c332e;
+  --color-sky-950: #321916;
+  --color-indigo-50: #fdf6f4;
+  --color-indigo-100: #f9e8e3;
+  --color-indigo-200: #f2d0c7;
+  --color-indigo-300: #e6b0a3;
+  --color-indigo-400: #d68f80;
+  --color-indigo-500: #c27566;
+  --color-indigo-600: #a85d50;
+  --color-indigo-700: #8c4a40;
+  --color-indigo-800: #713c35;
+  --color-indigo-900: #5c332e;
+  --color-indigo-950: #321916;
+  --color-blue-50: #fdf6f4;
+  --color-blue-100: #f9e8e3;
+  --color-blue-200: #f2d0c7;
+  --color-blue-300: #e6b0a3;
+  --color-blue-400: #d68f80;
+  --color-blue-500: #c27566;
+  --color-blue-600: #a85d50;
+  --color-blue-700: #8c4a40;
+  --color-blue-800: #713c35;
+  --color-blue-900: #5c332e;
+  --color-blue-950: #321916;
+  --color-violet-50: #fdf6f4;
+  --color-violet-100: #f9e8e3;
+  --color-violet-200: #f2d0c7;
+  --color-violet-300: #e6b0a3;
+  --color-violet-400: #d68f80;
+  --color-violet-500: #c27566;
+  --color-violet-600: #a85d50;
+  --color-violet-700: #8c4a40;
+  --color-violet-800: #713c35;
+  --color-violet-900: #5c332e;
+  --color-violet-950: #321916;
+  --color-purple-50: #fdf6f4;
+  --color-purple-100: #f9e8e3;
+  --color-purple-200: #f2d0c7;
+  --color-purple-300: #e6b0a3;
+  --color-purple-400: #d68f80;
+  --color-purple-500: #c27566;
+  --color-purple-600: #a85d50;
+  --color-purple-700: #8c4a40;
+  --color-purple-800: #713c35;
+  --color-purple-900: #5c332e;
+  --color-purple-950: #321916;
+  --color-emerald-50: #fdf6f4;
+  --color-emerald-100: #f9e8e3;
+  --color-emerald-200: #f2d0c7;
+  --color-emerald-300: #e6b0a3;
+  --color-emerald-400: #d68f80;
+  --color-emerald-500: #c27566;
+  --color-emerald-600: #a85d50;
+  --color-emerald-700: #8c4a40;
+  --color-emerald-800: #713c35;
+  --color-emerald-900: #5c332e;
+  --color-emerald-950: #321916;
+  --color-teal-50: #fff1f2;
+  --color-teal-100: #ffe0e3;
+  --color-teal-200: #ffc6cc;
+  --color-teal-300: #ff9ba6;
+  --color-teal-400: #f86476;
+  --color-teal-500: #ec3550;
+  --color-teal-600: #d4173a;
+  --color-teal-700: #b20f30;
+  --color-teal-800: #94102e;
+  --color-teal-900: #7e112d;
+  --color-teal-950: #460414;
+  --color-fuchsia-50: #fff1f2;
+  --color-fuchsia-100: #ffe0e3;
+  --color-fuchsia-200: #ffc6cc;
+  --color-fuchsia-300: #ff9ba6;
+  --color-fuchsia-400: #f86476;
+  --color-fuchsia-500: #ec3550;
+  --color-fuchsia-600: #d4173a;
+  --color-fuchsia-700: #b20f30;
+  --color-fuchsia-800: #94102e;
+  --color-fuchsia-900: #7e112d;
+  --color-fuchsia-950: #460414;
+  --color-cyan-50: #fff8f3;
+  --color-cyan-100: #ffeee2;
+  --color-cyan-200: #ffdcc5;
+  --color-cyan-300: #ffc5a1;
+  --color-cyan-400: #ffa874;
+  --color-cyan-500: #f98b51;
+  --color-cyan-600: #e86f36;
+  --color-cyan-700: #c1552a;
+  --color-cyan-800: #9a4527;
+  --color-cyan-900: #7c3a24;
+  --color-cyan-950: #431b0f;
+  --color-amber-50: #fff8f3;
+  --color-amber-100: #ffeee2;
+  --color-amber-200: #ffdcc5;
+  --color-amber-300: #ffc5a1;
+  --color-amber-400: #ffa874;
+  --color-amber-500: #f98b51;
+  --color-amber-600: #e86f36;
+  --color-amber-700: #c1552a;
+  --color-amber-800: #9a4527;
+  --color-amber-900: #7c3a24;
+  --color-amber-950: #431b0f;
+  --color-yellow-50: #fff8f3;
+  --color-yellow-100: #ffeee2;
+  --color-yellow-200: #ffdcc5;
+  --color-yellow-300: #ffc5a1;
+  --color-yellow-400: #ffa874;
+  --color-yellow-500: #f98b51;
+  --color-yellow-600: #e86f36;
+  --color-yellow-700: #c1552a;
+  --color-yellow-800: #9a4527;
+  --color-yellow-900: #7c3a24;
+  --color-yellow-950: #431b0f;
+  --color-orange-50: #fff8f3;
+  --color-orange-100: #ffeee2;
+  --color-orange-200: #ffdcc5;
+  --color-orange-300: #ffc5a1;
+  --color-orange-400: #ffa874;
+  --color-orange-500: #f98b51;
+  --color-orange-600: #e86f36;
+  --color-orange-700: #c1552a;
+  --color-orange-800: #9a4527;
+  --color-orange-900: #7c3a24;
+  --color-orange-950: #431b0f;
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+}
+
+html {
+  color: var(--color-ink);
+  background: var(--color-canvas);
+}
+body {
+  background:
+    radial-gradient(1200px 600px at 100% 0%, rgb(255 220 197 / 0.45), transparent 60%),
+    radial-gradient(900px 500px at 0% 40%, rgb(242 208 199 / 0.4), transparent 60%),
+    var(--color-canvas);
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-ocean-600);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+@utility input {
+  @apply w-full rounded-lg border border-field bg-white px-3 py-2.5 text-[15px] text-ink placeholder:text-muted/70 focus:border-brand-600 focus:outline-none focus:ring-2 focus:ring-brand-600/40 aria-invalid:border-coral-600 aria-invalid:bg-coral-50/40;
+}
+/* Checkboxes flagged by a form check get a red ring. */
+input[type="checkbox"][aria-invalid="true"] {
+  outline: 2px solid var(--color-coral-600);
+  outline-offset: 2px;
+}
+@utility label {
+  @apply mb-1.5 block text-sm font-medium text-ink-soft;
+}
+@utility btn {
+  @apply inline-flex items-center justify-center gap-2 rounded-lg px-4 py-2.5 text-sm font-semibold transition disabled:cursor-not-allowed disabled:opacity-50;
+}
+@utility btn-primary {
+  @apply btn bg-gradient-to-r from-rosegold-600 to-crimson-700 text-white shadow-sm shadow-crimson-700/20 hover:from-rosegold-700 hover:to-crimson-800;
+}
+@utility btn-sun {
+  @apply btn bg-gradient-to-r from-peach-300 to-rosegold-300 text-ink shadow-lg shadow-rosegold-500/30 hover:from-peach-200 hover:to-rosegold-200;
+}
+@utility text-gradient {
+  @apply bg-gradient-to-r from-crimson-600 via-rosegold-600 to-peach-600 bg-clip-text text-transparent;
+}
+@utility btn-secondary {
+  @apply btn border border-line bg-white text-ink hover:bg-canvas;
+}
+@utility btn-ghost {
+  @apply btn text-ink-soft hover:bg-white;
+}
+@utility card {
+  @apply rounded-2xl border border-line bg-white;
+}

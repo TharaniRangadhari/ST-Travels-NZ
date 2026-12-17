@@ -1,0 +1,499 @@
+{
+  "_note": "The trip planner's question bank, loaded into the plan_questions table on first start. Advisors edit it at /advisor/plan-questions. Never state a price, visa or health rule as fact: hedge and link the official source.",
+  "questions": [
+    {
+      "id": "pq-queenstown-weekend",
+      "label": "In New Zealand",
+      "question": "Long weekend in Queenstown for 2 adults in August, about $2,500",
+      "keywords": [
+        "queenstown",
+        "wanaka",
+        "ski",
+        "snow",
+        "long weekend",
+        "remarkables",
+        "coronet peak",
+        "arrowtown"
+      ],
+      "text": "Here's a relaxed long weekend in Queenstown. August is ski season, so flights and rooms fill up early.",
+      "days": [
+        {
+          "day": "Day 1",
+          "plan": "Fly to Queenstown (about 1h 50m from Auckland). Gondola up Bob's Peak for sunset views."
+        },
+        {
+          "day": "Day 2",
+          "plan": "A day on the slopes at Coronet Peak or The Remarkables, or a scenic drive to Glenorchy."
+        },
+        {
+          "day": "Day 3",
+          "plan": "Arrowtown in the morning, then a wine tasting in the Gibbston Valley."
+        },
+        {
+          "day": "Day 4",
+          "plan": "Lake Wakatipu walk and brunch, then fly home."
+        }
+      ],
+      "estimate": "Your budget may cover flights and 3 nights for two, but an advisor needs to check real prices.",
+      "sources": [],
+      "featured": true
+    },
+    {
+      "id": "pq-gold-coast-family",
+      "label": "Family holiday",
+      "question": "10-day family trip to the Gold Coast in July, 2 adults 2 kids, $6,000",
+      "keywords": [
+        "gold coast",
+        "theme park",
+        "family",
+        "kids",
+        "surfers paradise",
+        "broadbeach",
+        "school holidays",
+        "australia"
+      ],
+      "text": "Here's a relaxed 10-day plan for a family on the Gold Coast in July (school holidays, so book early).",
+      "days": [
+        {
+          "day": "Day 1",
+          "plan": "Fly Auckland → Gold Coast (about 3h 40m). Settle in at Broadbeach or Surfers Paradise."
+        },
+        {
+          "day": "Day 2–4",
+          "plan": "Theme parks. A multi-park pass usually works out cheaper than single tickets."
+        },
+        {
+          "day": "Day 5",
+          "plan": "Rest day at Burleigh Heads: beach, park and the weekend markets."
+        },
+        {
+          "day": "Day 6",
+          "plan": "Day trip to the hinterland: Springbrook rainforest and waterfalls."
+        },
+        {
+          "day": "Day 7–9",
+          "plan": "Wildlife sanctuary, a whale-watching cruise (July is the season) and free time."
+        },
+        {
+          "day": "Day 10",
+          "plan": "Fly home."
+        }
+      ],
+      "estimate": "Your budget may be workable for flights plus 9 nights in an apartment, but an advisor needs to check real prices.",
+      "sources": [],
+      "featured": true
+    },
+    {
+      "id": "pq-mumbai-family-visit",
+      "label": "Visiting family",
+      "question": "Visiting family in Mumbai for 3 weeks in March",
+      "keywords": [
+        "mumbai",
+        "india",
+        "visiting family",
+        "whanau",
+        "delhi",
+        "goa",
+        "wedding",
+        "diwali"
+      ],
+      "text": "Here's a starting shape for a 3-week family visit. Your advisor will look for fares with good baggage allowances, which matter for gifts and long stays.",
+      "days": [
+        {
+          "day": "Day 1–2",
+          "plan": "Fly Auckland → Mumbai, usually via Singapore or Kuala Lumpur. Allow a rest day on arrival."
+        },
+        {
+          "day": "Day 3–18",
+          "plan": "Time with family. Optional 2-night trip to Lonavala or Goa if you want a break."
+        },
+        {
+          "day": "Day 19–21",
+          "plan": "Fly home. Consider a stopover on the way back to break up the journey."
+        }
+      ],
+      "estimate": "Your advisor will confirm real fares for your dates.",
+      "sources": [
+        {
+          "label": "SafeTravel: India (NZ Government)",
+          "url": "https://www.safetravel.govt.nz"
+        }
+      ],
+      "featured": true
+    },
+    {
+      "id": "pq-usa-visa",
+      "label": "Rules question",
+      "question": "What are the visa rules for the USA?",
+      "keywords": [
+        "visa",
+        "esta",
+        "usa",
+        "united states",
+        "america",
+        "entry rules",
+        "waiver"
+      ],
+      "text": "I can't confirm visa or entry rules myself, because they change and depend on your passport. Please check the official government pages below, and your ST advisor will confirm what applies to your trip before you book.",
+      "days": [],
+      "estimate": "",
+      "sources": [
+        {
+          "label": "SafeTravel (NZ Government)",
+          "url": "https://www.safetravel.govt.nz"
+        },
+        {
+          "label": "US Department of State: visas",
+          "url": "https://travel.state.gov"
+        }
+      ],
+      "featured": true
+    },
+    {
+      "id": "pq-rarotonga-couple",
+      "label": "Island escape",
+      "question": "A week in Rarotonga for a couple in May",
+      "keywords": [
+        "rarotonga",
+        "cook islands",
+        "aitutaki",
+        "lagoon",
+        "island",
+        "couple",
+        "honeymoon"
+      ],
+      "text": "Here's an easy-paced week in Rarotonga. May is usually drier and less humid than summer, and the Cook Islands use the NZ dollar.",
+      "days": [
+        {
+          "day": "Day 1",
+          "plan": "Fly Auckland → Rarotonga (about 4 hours; you arrive the day before you left, thanks to the date line). Settle in at Muri."
+        },
+        {
+          "day": "Day 2",
+          "plan": "Snorkel and kayak in Muri Lagoon, then an island night with dinner and dancing."
+        },
+        {
+          "day": "Day 3",
+          "plan": "Cross-island walk to Te Rua Manga (the Needle), with a guide if the track is wet."
+        },
+        {
+          "day": "Day 4–5",
+          "plan": "Optional day trip or overnight in Aitutaki for its lagoon cruise."
+        },
+        {
+          "day": "Day 6",
+          "plan": "Punanga Nui market (Saturday), scooter around the island and a sunset at Black Rock."
+        },
+        {
+          "day": "Day 7",
+          "plan": "Fly home."
+        }
+      ],
+      "estimate": "",
+      "sources": [],
+      "featured": false
+    },
+    {
+      "id": "pq-japan-spring",
+      "label": "Asia",
+      "question": "Two weeks in Japan in cherry blossom season",
+      "keywords": [
+        "japan",
+        "tokyo",
+        "kyoto",
+        "osaka",
+        "cherry blossom",
+        "sakura",
+        "hakone",
+        "bullet train",
+        "spring"
+      ],
+      "text": "Here's a first-timer's two weeks in Japan. Cherry blossom (usually late March to early April) is the busiest time, so rooms and rail seats go early.",
+      "days": [
+        {
+          "day": "Day 1",
+          "plan": "Fly Auckland → Tokyo (about 11 hours direct). Rest near your hotel."
+        },
+        {
+          "day": "Day 2–5",
+          "plan": "Tokyo: Asakusa, Shinjuku Gyoen for blossom, Shibuya and a day trip to Nikkō or Kamakura."
+        },
+        {
+          "day": "Day 6–7",
+          "plan": "Hakone: hot springs, the lake and views of Mt Fuji on a clear day."
+        },
+        {
+          "day": "Day 8–11",
+          "plan": "Kyoto by bullet train: temples, the Philosopher's Path and a day in Nara."
+        },
+        {
+          "day": "Day 12–13",
+          "plan": "Osaka for street food and an easy last couple of days."
+        },
+        {
+          "day": "Day 14",
+          "plan": "Fly home from Osaka (Kansai) or back via Tokyo."
+        }
+      ],
+      "estimate": "",
+      "sources": [
+        {
+          "label": "SafeTravel: Japan (NZ Government)",
+          "url": "https://www.safetravel.govt.nz"
+        }
+      ],
+      "featured": false
+    },
+    {
+      "id": "pq-fiji-kids",
+      "label": "Family holiday",
+      "question": "Fiji resort holiday with kids in the school holidays",
+      "keywords": [
+        "fiji",
+        "nadi",
+        "denarau",
+        "coral coast",
+        "resort",
+        "kids club",
+        "family",
+        "pacific"
+      ],
+      "text": "Here's a simple week in Fiji with children. Resorts with a kids' club give everyone a break; school holidays book out early.",
+      "days": [
+        {
+          "day": "Day 1",
+          "plan": "Fly Auckland → Nadi (about 3 hours). Transfer to Denarau or the Coral Coast."
+        },
+        {
+          "day": "Day 2–3",
+          "plan": "Pool, kids' club and the beach. Keep the first days easy in the heat."
+        },
+        {
+          "day": "Day 4",
+          "plan": "Day cruise to a Mamanuca island for snorkelling."
+        },
+        {
+          "day": "Day 5–6",
+          "plan": "Village visit or the Sabeto mud pools, then free time at the resort."
+        },
+        {
+          "day": "Day 7",
+          "plan": "Fly home."
+        }
+      ],
+      "estimate": "",
+      "sources": [],
+      "featured": false
+    },
+    {
+      "id": "pq-south-island-roadtrip",
+      "label": "In New Zealand",
+      "question": "10-day South Island road trip in summer",
+      "keywords": [
+        "south island",
+        "road trip",
+        "campervan",
+        "christchurch",
+        "tekapo",
+        "franz josef",
+        "milford",
+        "wanaka",
+        "drive"
+      ],
+      "text": "Here's a classic 10-day South Island loop from Christchurch. Summer is busy, so book campervans and Milford Sound cruises early.",
+      "days": [
+        {
+          "day": "Day 1",
+          "plan": "Fly to Christchurch, pick up the car or campervan, drive to Lake Tekapo (about 3 hours)."
+        },
+        {
+          "day": "Day 2",
+          "plan": "Tekapo stargazing, then on to Aoraki / Mount Cook for the Hooker Valley Track."
+        },
+        {
+          "day": "Day 3–4",
+          "plan": "Wānaka via the Lindis Pass, then Queenstown."
+        },
+        {
+          "day": "Day 5",
+          "plan": "Day trip to Milford Sound with a cruise (a long drive, so consider a coach or a flight)."
+        },
+        {
+          "day": "Day 6–7",
+          "plan": "Over the Haast Pass to the glaciers at Franz Josef and Fox."
+        },
+        {
+          "day": "Day 8",
+          "plan": "Hokitika and Punakaiki's Pancake Rocks."
+        },
+        {
+          "day": "Day 9",
+          "plan": "Arthur's Pass back to Christchurch, or ride the TranzAlpine train."
+        },
+        {
+          "day": "Day 10",
+          "plan": "Fly home."
+        }
+      ],
+      "estimate": "",
+      "sources": [
+        {
+          "label": "NZTA: road conditions and closures",
+          "url": "https://www.nzta.govt.nz"
+        }
+      ],
+      "featured": false
+    },
+    {
+      "id": "pq-london-paris",
+      "label": "Europe",
+      "question": "Three weeks in London and Paris",
+      "keywords": [
+        "london",
+        "paris",
+        "europe",
+        "uk",
+        "france",
+        "eurostar",
+        "big oe",
+        "england"
+      ],
+      "text": "Here's a three-week shape for London and Paris. The flight is long, so plan an easy first day and think about a stopover.",
+      "days": [
+        {
+          "day": "Day 1–2",
+          "plan": "Fly Auckland → London, usually via Asia or the Middle East (about 24–28 hours). Stopover optional."
+        },
+        {
+          "day": "Day 3–9",
+          "plan": "London: museums, markets, a West End show and day trips to Bath, Oxford or the Cotswolds."
+        },
+        {
+          "day": "Day 10",
+          "plan": "Eurostar to Paris (about 2h 20m)."
+        },
+        {
+          "day": "Day 11–17",
+          "plan": "Paris: the Louvre, Montmartre, a Seine cruise and a day at Versailles."
+        },
+        {
+          "day": "Day 18–20",
+          "plan": "Optional side trip: Bruges, Amsterdam or the Loire Valley."
+        },
+        {
+          "day": "Day 21",
+          "plan": "Fly home."
+        }
+      ],
+      "estimate": "",
+      "sources": [
+        {
+          "label": "SafeTravel (NZ Government)",
+          "url": "https://www.safetravel.govt.nz"
+        }
+      ],
+      "featured": false
+    },
+    {
+      "id": "pq-visa-general",
+      "label": "Rules question",
+      "question": "Do I need a visa?",
+      "keywords": [
+        "visa",
+        "entry",
+        "entry requirements",
+        "visa free",
+        "evisa",
+        "arrival card"
+      ],
+      "text": "Visa and entry rules depend on your passport, where you're going and why, and they change often, so I can't confirm them for you. SafeTravel links to each country's official advice, and your ST advisor will check what applies before you book.",
+      "days": [],
+      "estimate": "",
+      "sources": [
+        {
+          "label": "SafeTravel (NZ Government)",
+          "url": "https://www.safetravel.govt.nz"
+        }
+      ],
+      "featured": false
+    },
+    {
+      "id": "pq-passport-validity",
+      "label": "Rules question",
+      "question": "How long does my passport need to be valid?",
+      "keywords": [
+        "passport",
+        "valid",
+        "validity",
+        "expiry",
+        "expire",
+        "renew",
+        "six months"
+      ],
+      "text": "Many countries want your passport valid for some months beyond the day you leave, but the rule depends on the country and your passport, so I can't confirm it for you. Check the official pages below, and renew early if yours is close.",
+      "days": [],
+      "estimate": "",
+      "sources": [
+        {
+          "label": "New Zealand passports (DIA)",
+          "url": "https://www.passports.govt.nz"
+        },
+        {
+          "label": "SafeTravel (NZ Government)",
+          "url": "https://www.safetravel.govt.nz"
+        }
+      ],
+      "featured": false
+    },
+    {
+      "id": "pq-travel-insurance",
+      "label": "Before you go",
+      "question": "Do I need travel insurance?",
+      "keywords": [
+        "insurance",
+        "insured",
+        "cover",
+        "medical",
+        "cancellation"
+      ],
+      "text": "We strongly recommend travel insurance from the day you book, so you're covered if plans change or you need medical care overseas. Your advisor can explain options, but the policy wording decides what's covered.",
+      "days": [],
+      "estimate": "",
+      "sources": [
+        {
+          "label": "SafeTravel: travel insurance advice",
+          "url": "https://www.safetravel.govt.nz"
+        }
+      ],
+      "featured": false
+    },
+    {
+      "id": "pq-vaccinations",
+      "label": "Before you go",
+      "question": "Do I need vaccinations for my trip?",
+      "keywords": [
+        "vaccination",
+        "vaccine",
+        "jab",
+        "health",
+        "malaria",
+        "yellow fever",
+        "immunisation"
+      ],
+      "text": "I can't give health advice. Vaccination needs depend on where you're going and your own health, so please talk to your doctor or a travel clinic at least 6–8 weeks before you leave.",
+      "days": [],
+      "estimate": "",
+      "sources": [
+        {
+          "label": "Ministry of Health (Manatū Hauora)",
+          "url": "https://www.health.govt.nz"
+        },
+        {
+          "label": "SafeTravel (NZ Government)",
+          "url": "https://www.safetravel.govt.nz"
+        }
+      ],
+      "featured": false
+    }
+  ]
+}

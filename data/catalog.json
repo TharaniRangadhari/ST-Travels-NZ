@@ -1,0 +1,804 @@
+{
+  "_note": "Reference content loaded into the database on first start (lib/server/db/seed.ts). Photos: Unsplash ids and Wikimedia Commons files, credited on the pages. Flying times are typical, not schedules.",
+  "airports": [
+    {
+      "code": "AKL",
+      "city": "Auckland",
+      "country": "New Zealand",
+      "hoursFromAKL": 0,
+      "region": "nz",
+      "lat": -37.008,
+      "lon": 174.785
+    },
+    {
+      "code": "WLG",
+      "city": "Wellington",
+      "country": "New Zealand",
+      "hoursFromAKL": 1,
+      "region": "nz",
+      "lat": -41.327,
+      "lon": 174.805
+    },
+    {
+      "code": "CHC",
+      "city": "Christchurch",
+      "country": "New Zealand",
+      "hoursFromAKL": 1.3,
+      "region": "nz",
+      "lat": -43.489,
+      "lon": 172.532
+    },
+    {
+      "code": "ZQN",
+      "city": "Queenstown",
+      "country": "New Zealand",
+      "hoursFromAKL": 1.8,
+      "region": "nz",
+      "lat": -45.021,
+      "lon": 168.739
+    },
+    {
+      "code": "DUD",
+      "city": "Dunedin",
+      "country": "New Zealand",
+      "hoursFromAKL": 1.8,
+      "region": "nz",
+      "lat": -45.928,
+      "lon": 170.198
+    },
+    {
+      "code": "NSN",
+      "city": "Nelson",
+      "country": "New Zealand",
+      "hoursFromAKL": 1.2,
+      "region": "nz",
+      "lat": -41.298,
+      "lon": 173.221
+    },
+    {
+      "code": "NPE",
+      "city": "Napier",
+      "country": "New Zealand",
+      "hoursFromAKL": 1,
+      "region": "nz",
+      "lat": -39.466,
+      "lon": 176.87
+    },
+    {
+      "code": "ROT",
+      "city": "Rotorua",
+      "country": "New Zealand",
+      "hoursFromAKL": 0.8,
+      "region": "nz",
+      "lat": -38.109,
+      "lon": 176.317
+    },
+    {
+      "code": "TRG",
+      "city": "Tauranga",
+      "country": "New Zealand",
+      "hoursFromAKL": 0.7,
+      "region": "nz",
+      "lat": -37.672,
+      "lon": 176.196
+    },
+    {
+      "code": "NPL",
+      "city": "New Plymouth",
+      "country": "New Zealand",
+      "hoursFromAKL": 0.9,
+      "region": "nz",
+      "lat": -39.009,
+      "lon": 174.179
+    },
+    {
+      "code": "PMR",
+      "city": "Palmerston North",
+      "country": "New Zealand",
+      "hoursFromAKL": 1,
+      "region": "nz",
+      "lat": -40.321,
+      "lon": 175.617
+    },
+    {
+      "code": "KKE",
+      "city": "Kerikeri",
+      "country": "New Zealand",
+      "hoursFromAKL": 0.8,
+      "region": "nz",
+      "lat": -35.262,
+      "lon": 173.912
+    },
+    {
+      "code": "WRE",
+      "city": "Whangārei",
+      "country": "New Zealand",
+      "hoursFromAKL": 0.7,
+      "region": "nz",
+      "lat": -35.768,
+      "lon": 174.365
+    },
+    {
+      "code": "GIS",
+      "city": "Gisborne",
+      "country": "New Zealand",
+      "hoursFromAKL": 1,
+      "region": "nz",
+      "lat": -38.663,
+      "lon": 177.978
+    },
+    {
+      "code": "TUO",
+      "city": "Taupō",
+      "country": "New Zealand",
+      "hoursFromAKL": 0.8,
+      "region": "nz",
+      "lat": -38.74,
+      "lon": 176.084
+    },
+    {
+      "code": "BHE",
+      "city": "Blenheim",
+      "country": "New Zealand",
+      "hoursFromAKL": 1.3,
+      "region": "nz",
+      "lat": -41.518,
+      "lon": 173.87
+    },
+    {
+      "code": "HKK",
+      "city": "Hokitika",
+      "country": "New Zealand",
+      "hoursFromAKL": 1.7,
+      "region": "nz",
+      "lat": -42.714,
+      "lon": 170.985
+    },
+    {
+      "code": "IVC",
+      "city": "Invercargill",
+      "country": "New Zealand",
+      "hoursFromAKL": 1.8,
+      "region": "nz",
+      "lat": -46.412,
+      "lon": 168.313
+    },
+    {
+      "code": "SYD",
+      "city": "Sydney",
+      "country": "Australia",
+      "hoursFromAKL": 3.3,
+      "region": "australia",
+      "lat": -33.946,
+      "lon": 151.177
+    },
+    {
+      "code": "MEL",
+      "city": "Melbourne",
+      "country": "Australia",
+      "hoursFromAKL": 3.8,
+      "region": "australia",
+      "lat": -37.669,
+      "lon": 144.841
+    },
+    {
+      "code": "BNE",
+      "city": "Brisbane",
+      "country": "Australia",
+      "hoursFromAKL": 3.3,
+      "region": "australia",
+      "lat": -27.384,
+      "lon": 153.117
+    },
+    {
+      "code": "OOL",
+      "city": "Gold Coast",
+      "country": "Australia",
+      "hoursFromAKL": 3.4,
+      "region": "australia",
+      "lat": -28.164,
+      "lon": 153.505
+    },
+    {
+      "code": "PER",
+      "city": "Perth",
+      "country": "Australia",
+      "hoursFromAKL": 7,
+      "region": "australia",
+      "lat": -31.94,
+      "lon": 115.967
+    },
+    {
+      "code": "NAN",
+      "city": "Nadi",
+      "country": "Fiji",
+      "hoursFromAKL": 3,
+      "region": "pacific",
+      "lat": -17.755,
+      "lon": 177.443
+    },
+    {
+      "code": "RAR",
+      "city": "Rarotonga",
+      "country": "Cook Islands",
+      "hoursFromAKL": 3.8,
+      "region": "pacific",
+      "lat": -21.203,
+      "lon": -159.806
+    },
+    {
+      "code": "APW",
+      "city": "Apia",
+      "country": "Samoa",
+      "hoursFromAKL": 3.8,
+      "region": "pacific",
+      "lat": -13.83,
+      "lon": -172.008
+    },
+    {
+      "code": "TBU",
+      "city": "Nukuʻalofa",
+      "country": "Tonga",
+      "hoursFromAKL": 2.8,
+      "region": "pacific",
+      "lat": -21.241,
+      "lon": -175.15
+    },
+    {
+      "code": "HNL",
+      "city": "Honolulu",
+      "country": "USA",
+      "hoursFromAKL": 8.8,
+      "region": "usa",
+      "lat": 21.319,
+      "lon": -157.922
+    },
+    {
+      "code": "BOM",
+      "city": "Mumbai",
+      "country": "India",
+      "hoursFromAKL": 17,
+      "region": "india",
+      "lat": 19.089,
+      "lon": 72.868
+    },
+    {
+      "code": "DEL",
+      "city": "Delhi",
+      "country": "India",
+      "hoursFromAKL": 16.5,
+      "region": "india",
+      "lat": 28.556,
+      "lon": 77.1
+    },
+    {
+      "code": "MAA",
+      "city": "Chennai",
+      "country": "India",
+      "hoursFromAKL": 16,
+      "region": "india",
+      "lat": 12.994,
+      "lon": 80.171
+    },
+    {
+      "code": "SIN",
+      "city": "Singapore",
+      "country": "Singapore",
+      "hoursFromAKL": 10.5,
+      "region": "asia",
+      "lat": 1.364,
+      "lon": 103.991
+    },
+    {
+      "code": "HND",
+      "city": "Tokyo",
+      "country": "Japan",
+      "hoursFromAKL": 11,
+      "region": "asia",
+      "lat": 35.549,
+      "lon": 139.78
+    },
+    {
+      "code": "PVG",
+      "city": "Shanghai",
+      "country": "China",
+      "hoursFromAKL": 12,
+      "region": "asia",
+      "lat": 31.143,
+      "lon": 121.805
+    },
+    {
+      "code": "BKK",
+      "city": "Bangkok",
+      "country": "Thailand",
+      "hoursFromAKL": 11.5,
+      "region": "asia",
+      "lat": 13.69,
+      "lon": 100.75
+    },
+    {
+      "code": "LAX",
+      "city": "Los Angeles",
+      "country": "USA",
+      "hoursFromAKL": 12,
+      "region": "usa",
+      "lat": 33.942,
+      "lon": -118.408
+    },
+    {
+      "code": "SFO",
+      "city": "San Francisco",
+      "country": "USA",
+      "hoursFromAKL": 12,
+      "region": "usa",
+      "lat": 37.619,
+      "lon": -122.375
+    },
+    {
+      "code": "JFK",
+      "city": "New York",
+      "country": "USA",
+      "hoursFromAKL": 17.5,
+      "region": "usa",
+      "lat": 40.641,
+      "lon": -73.778
+    },
+    {
+      "code": "LHR",
+      "city": "London",
+      "country": "United Kingdom",
+      "hoursFromAKL": 24,
+      "region": "europe",
+      "lat": 51.47,
+      "lon": -0.454
+    },
+    {
+      "code": "CDG",
+      "city": "Paris",
+      "country": "France",
+      "hoursFromAKL": 25,
+      "region": "europe",
+      "lat": 49.01,
+      "lon": 2.548
+    }
+  ],
+  "destinations": [
+    {
+      "name": "Sydney",
+      "country": "Australia",
+      "kind": "City",
+      "region": "australia",
+      "airport": "SYD",
+      "blurb": "Harbour ferries, Bondi beach and the Blue Mountains a train ride away.",
+      "photo": "1506973035872-a4ec16b8e8d9",
+      "bestTime": "Sep – Nov, Mar – May"
+    },
+    {
+      "name": "Gold Coast",
+      "country": "Australia",
+      "kind": "City",
+      "region": "australia",
+      "airport": "OOL",
+      "blurb": "Theme parks, surf beaches and rainforest hinterland. A family favourite.",
+      "photo": "1523482580672-f109ba8cb9be",
+      "bestTime": "Apr – Oct"
+    },
+    {
+      "name": "Australia",
+      "country": "Australia",
+      "kind": "Country",
+      "region": "australia",
+      "airport": "SYD",
+      "blurb": "Beaches, cities and outback, just across the ditch.",
+      "photo": "1506973035872-a4ec16b8e8d9",
+      "bestTime": "All year"
+    },
+    {
+      "name": "Rarotonga",
+      "country": "Cook Islands",
+      "kind": "Place",
+      "region": "pacific",
+      "airport": "RAR",
+      "blurb": "Lagoon snorkelling, island nights and NZ dollars.",
+      "photo": "1507525428034-b723cf961d3e",
+      "bestTime": "May – Oct"
+    },
+    {
+      "name": "Fiji",
+      "country": "Fiji",
+      "kind": "Country",
+      "region": "pacific",
+      "airport": "NAN",
+      "blurb": "Kids' clubs, island resorts and warm water all year.",
+      "photo": "1507525428034-b723cf961d3e",
+      "bestTime": "May – Oct"
+    },
+    {
+      "name": "Samoa",
+      "country": "Samoa",
+      "kind": "Country",
+      "region": "pacific",
+      "airport": "APW",
+      "blurb": "Waterfalls, beach fale and family connections.",
+      "photo": "1507525428034-b723cf961d3e",
+      "bestTime": "May – Oct"
+    },
+    {
+      "name": "Mumbai",
+      "country": "India",
+      "kind": "City",
+      "region": "india",
+      "airport": "BOM",
+      "blurb": "Family visits, weddings and the buzz of India's biggest city.",
+      "photo": "1564507592333-c60657eea523",
+      "bestTime": "Nov – Feb"
+    },
+    {
+      "name": "Agra (Taj Mahal)",
+      "country": "India",
+      "kind": "Place",
+      "region": "india",
+      "airport": "DEL",
+      "blurb": "See the Taj Mahal at sunrise, a few hours from Delhi.",
+      "photo": "1524492412937-b28074a5d7da",
+      "bestTime": "Oct – Mar"
+    },
+    {
+      "name": "India",
+      "country": "India",
+      "kind": "Country",
+      "region": "india",
+      "airport": "DEL",
+      "blurb": "Weddings, festivals and long visits home.",
+      "photo": "1564507592333-c60657eea523",
+      "bestTime": "Oct – Mar"
+    },
+    {
+      "name": "Singapore",
+      "country": "Singapore",
+      "kind": "City",
+      "region": "asia",
+      "airport": "SIN",
+      "blurb": "The classic stopover: hawker food, gardens and Sentosa.",
+      "photo": "1540959733332-eab4deabeeaf",
+      "bestTime": "Feb – Apr"
+    },
+    {
+      "name": "Tokyo",
+      "country": "Japan",
+      "kind": "City",
+      "region": "asia",
+      "airport": "HND",
+      "blurb": "Neon streets, theme parks and the bullet train.",
+      "photo": "1540959733332-eab4deabeeaf",
+      "bestTime": "Mar – May, Oct – Nov"
+    },
+    {
+      "name": "Kyoto",
+      "country": "Japan",
+      "kind": "City",
+      "region": "asia",
+      "airport": "HND",
+      "blurb": "Temples, gardens and old streets. Stunning in cherry blossom season.",
+      "photo": "1493976040374-85c8e12f0c0e",
+      "bestTime": "Mar – May, Oct – Nov"
+    },
+    {
+      "name": "Japan",
+      "country": "Japan",
+      "kind": "Country",
+      "region": "asia",
+      "airport": "HND",
+      "blurb": "Snow, cities and cherry blossom.",
+      "photo": "1493976040374-85c8e12f0c0e",
+      "bestTime": "Mar – May, Oct – Nov"
+    },
+    {
+      "name": "Los Angeles",
+      "country": "USA",
+      "kind": "City",
+      "region": "usa",
+      "airport": "LAX",
+      "blurb": "Disneyland, Hollywood and family on the west coast.",
+      "photo": "1534190760961-74e8c1c5c3da",
+      "bestTime": "Mar – May, Sep – Nov"
+    },
+    {
+      "name": "San Francisco",
+      "country": "USA",
+      "kind": "City",
+      "region": "usa",
+      "airport": "SFO",
+      "blurb": "The Golden Gate, cable cars and the start of a California road trip.",
+      "photo": "1501594907352-04cda38ebc29",
+      "bestTime": "Sep – Nov"
+    },
+    {
+      "name": "USA",
+      "country": "USA",
+      "kind": "Country",
+      "region": "usa",
+      "airport": "LAX",
+      "blurb": "Road trips, theme parks and big cities.",
+      "photo": "1501594907352-04cda38ebc29",
+      "bestTime": "All year"
+    },
+    {
+      "name": "London",
+      "country": "United Kingdom",
+      "kind": "City",
+      "region": "europe",
+      "airport": "LHR",
+      "blurb": "The big OE base: museums, markets and easy trips into Europe.",
+      "photo": "1513635269975-59663e0ac1ad",
+      "bestTime": "May – Sep"
+    },
+    {
+      "name": "Paris",
+      "country": "France",
+      "kind": "City",
+      "region": "europe",
+      "airport": "CDG",
+      "blurb": "Bridges, cafés and the Eiffel Tower.",
+      "photo": "1499856871958-5b9627545d1a",
+      "bestTime": "Apr – Jun, Sep – Oct"
+    },
+    {
+      "name": "Europe",
+      "country": "Europe",
+      "kind": "Region",
+      "region": "europe",
+      "airport": "LHR",
+      "blurb": "River cruises, rail passes and family reunions.",
+      "photo": "1499856871958-5b9627545d1a",
+      "bestTime": "May – Sep"
+    }
+  ],
+  "nzPlaces": [
+    {
+      "name": "Queenstown",
+      "region": "Otago",
+      "island": "South Island",
+      "airport": "ZQN",
+      "blurb": "Lake Wakatipu, ski fields in winter and adventure all year round.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Queenstown_1_%288168013172%29.jpg/960px-Queenstown_1_%288168013172%29.jpg",
+      "credit": {
+        "author": "Bernard Spragg",
+        "license": "CC0",
+        "file": "Queenstown_1_(8168013172).jpg"
+      },
+      "tags": [
+        "Adventure",
+        "Ski"
+      ],
+      "lat": -45.0312,
+      "lon": 168.6626,
+      "kind": "Town"
+    },
+    {
+      "name": "Rotorua",
+      "region": "Bay of Plenty",
+      "island": "North Island",
+      "airport": "ROT",
+      "blurb": "Geothermal parks, hot pools, mountain biking and Māori culture.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/ChampagnePool-Wai-O-Tapu_rotated_MC.jpg/960px-ChampagnePool-Wai-O-Tapu_rotated_MC.jpg",
+      "credit": {
+        "author": "Christian Mehlführer",
+        "license": "CC BY 2.5",
+        "file": "ChampagnePool-Wai-O-Tapu_rotated_MC.jpg"
+      },
+      "imageAlt": "Champagne Pool at Wai-O-Tapu, near Rotorua",
+      "tags": [
+        "Culture",
+        "Family"
+      ],
+      "lat": -38.1368,
+      "lon": 176.2497,
+      "kind": "City"
+    },
+    {
+      "name": "Bay of Islands",
+      "region": "Northland",
+      "island": "North Island",
+      "airport": "KKE",
+      "blurb": "Dolphins, sailing, beaches and history at Waitangi.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Lookout_over_Motuarohia_Island_%28Roberton_Island%29.jpg/960px-Lookout_over_Motuarohia_Island_%28Roberton_Island%29.jpg",
+      "credit": {
+        "author": "Pseudopanax",
+        "license": "CC BY 4.0",
+        "file": "Lookout_over_Motuarohia_Island_(Roberton_Island).jpg"
+      },
+      "tags": [
+        "Beach",
+        "Family"
+      ],
+      "lat": -35.2167,
+      "lon": 174.1667,
+      "kind": "Region"
+    },
+    {
+      "name": "Milford Sound",
+      "region": "Fiordland",
+      "island": "South Island",
+      "airport": "ZQN",
+      "blurb": "Waterfalls and sheer cliffs on a cruise through Piopiotahi.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Milford_Sound_Mitre_Peak.JPG/960px-Milford_Sound_Mitre_Peak.JPG",
+      "credit": {
+        "author": "MurielBendel",
+        "license": "CC BY-SA 4.0",
+        "file": "Milford_Sound_Mitre_Peak.JPG"
+      },
+      "tags": [
+        "Scenic",
+        "Nature"
+      ],
+      "lat": -44.6414,
+      "lon": 167.8974,
+      "kind": "Nature"
+    },
+    {
+      "name": "Aoraki / Mount Cook",
+      "region": "Canterbury",
+      "island": "South Island",
+      "airport": "CHC",
+      "blurb": "Aotearoa's highest peak, glacier lakes and dark-sky stargazing.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Aoraki_Mount_Cook.JPG/960px-Aoraki_Mount_Cook.JPG",
+      "credit": {
+        "author": "C.M. Lynch",
+        "license": "CC BY-SA 3.0",
+        "file": "Aoraki_Mount_Cook.JPG"
+      },
+      "tags": [
+        "Walks",
+        "Stargazing"
+      ],
+      "lat": -43.595,
+      "lon": 170.1418,
+      "kind": "Nature"
+    },
+    {
+      "name": "Abel Tasman National Park",
+      "region": "Tasman",
+      "island": "South Island",
+      "airport": "NSN",
+      "blurb": "Golden beaches, kayaking and an easy-going Great Walk.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/AnchorageBayNZDec022024_02.jpg/960px-AnchorageBayNZDec022024_02.jpg",
+      "credit": {
+        "author": "Hagai Agmon-Snir",
+        "license": "CC BY-SA 4.0",
+        "file": "AnchorageBayNZDec022024_02.jpg"
+      },
+      "tags": [
+        "Beach",
+        "Walks"
+      ],
+      "lat": -40.9333,
+      "lon": 172.9667,
+      "kind": "Nature"
+    },
+    {
+      "name": "Kaikōura",
+      "region": "Canterbury",
+      "island": "South Island",
+      "airport": "CHC",
+      "blurb": "Whale watching, seals and crayfish with mountain views.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Viewing_Platform_Kaikoura_Peninsular._%2814323884099%29.jpg/960px-Viewing_Platform_Kaikoura_Peninsular._%2814323884099%29.jpg",
+      "credit": {
+        "author": "Bernard Spragg",
+        "license": "CC0",
+        "file": "Viewing_Platform_Kaikoura_Peninsular._(14323884099).jpg"
+      },
+      "tags": [
+        "Wildlife",
+        "Scenic"
+      ],
+      "lat": -42.4008,
+      "lon": 173.6814,
+      "kind": "Town"
+    },
+    {
+      "name": "Franz Josef Glacier",
+      "region": "West Coast",
+      "island": "South Island",
+      "airport": "HKK",
+      "blurb": "Heli-hikes, rainforest walks and glacier views on the Coast.",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Franz_Josef_Glacier_-_K%C4%81_Roimata_o_Hine_Hukatere_-_FranzJosef10000.jpg/960px-Franz_Josef_Glacier_-_K%C4%81_Roimata_o_Hine_Hukatere_-_FranzJosef10000.jpg",
+      "credit": {
+        "author": "lumoplank",
+        "license": "CC0",
+        "file": "Franz_Josef_Glacier_-_Kā_Roimata_o_Hine_Hukatere_-_FranzJosef10000.jpg"
+      },
+      "tags": [
+        "Nature",
+        "Adventure"
+      ],
+      "lat": -43.4667,
+      "lon": 170.1833,
+      "kind": "Nature"
+    }
+  ],
+  "featuredDestinations": [
+    {
+      "key": "australia",
+      "name": "Australia",
+      "blurb": "Theme parks, beaches and whānau across the ditch",
+      "place": "Sydney Harbour",
+      "photo": "1506973035872-a4ec16b8e8d9",
+      "search": "Australia"
+    },
+    {
+      "key": "pacific",
+      "name": "Pacific Islands",
+      "blurb": "Rarotonga, Fiji and Samoa: lagoons for the whole family",
+      "place": "Tropical beach",
+      "photo": "1507525428034-b723cf961d3e",
+      "search": "Fiji"
+    },
+    {
+      "key": "india",
+      "name": "India",
+      "blurb": "Weddings, festivals and long visits home",
+      "place": "Taj Mahal, Agra",
+      "photo": "1564507592333-c60657eea523",
+      "search": "India"
+    },
+    {
+      "key": "usa",
+      "name": "USA",
+      "blurb": "Disneyland, road trips and family on the west coast",
+      "place": "Hollywood, Los Angeles",
+      "photo": "1534190760961-74e8c1c5c3da",
+      "search": "United States"
+    },
+    {
+      "key": "asia",
+      "name": "Asia",
+      "blurb": "Singapore stopovers, Japan in spring, family in China",
+      "place": "Kyoto, Japan",
+      "photo": "1493976040374-85c8e12f0c0e",
+      "search": "Asia"
+    },
+    {
+      "key": "europe",
+      "name": "Europe",
+      "blurb": "The big OE, river cruises and reunions",
+      "place": "Paris, France",
+      "photo": "1499856871958-5b9627545d1a",
+      "search": "Europe"
+    }
+  ],
+  "featuredRoutes": [
+    {
+      "from": "AKL",
+      "to": "ZQN"
+    },
+    {
+      "from": "AKL",
+      "to": "CHC"
+    },
+    {
+      "from": "AKL",
+      "to": "WLG"
+    },
+    {
+      "from": "WLG",
+      "to": "CHC"
+    },
+    {
+      "from": "AKL",
+      "to": "DUD"
+    },
+    {
+      "from": "AKL",
+      "to": "NSN"
+    },
+    {
+      "from": "WLG",
+      "to": "ZQN"
+    },
+    {
+      "from": "CHC",
+      "to": "ROT"
+    }
+  ]
+}

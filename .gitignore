@@ -1,7 +1,26 @@
 node_modules/
 .next/
+.next-e2e/
+.next-build/
 out/
 *.tsbuildinfo
 next-env.d.ts
 .env*
 !.env.example
+
+# Local database
+.data/
+
+# Test output
+/test-results/
+/playwright-report/
+/coverage/
+
+# Database backups made by scripts/ops/backup-db.mjs
+/backups/
+/test-reports/
+
+# Demo video working files (voice clips are re-made from the narration)
+/Documents/08-Demo/.voice/
+/Documents/08-Demo/.recording/
+/Documents/08-Demo/.last-run.log
