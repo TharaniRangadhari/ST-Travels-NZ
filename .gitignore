@@ -24,3 +24,5 @@ next-env.d.ts
 /Documents/08-Demo/.voice/
 /Documents/08-Demo/.recording/
 /Documents/08-Demo/.last-run.log
+
+tsconfig.tsbuildinfo
